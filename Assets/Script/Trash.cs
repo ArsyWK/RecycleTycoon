@@ -56,7 +56,8 @@ public class Trash : MonoBehaviour
         if (correctBin)
             Player.instance.totalDuit += price;
         else
-            Player.instance.totalDuit -= price;
+            // Player.instance.totalDuit -= price;
+            return;
 
         isInBin = true;
         DeactivateTrash();

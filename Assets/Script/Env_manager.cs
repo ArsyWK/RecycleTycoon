@@ -39,8 +39,8 @@ public class Env_manager : MonoBehaviour
     {
         if (sceneIndex > 2) sceneIndex = 2;
         if (sceneIndex < 0) sceneIndex = 0;
-        print(GameState.instance.state);
-        print(GameState.instance.sceneState);
+        // print(GameState.instance.state);
+        // print(GameState.instance.sceneState);
 
     }
     private void Awake()
@@ -108,7 +108,7 @@ public class Env_manager : MonoBehaviour
                 spawnCooldown = spawnInterval;
             }
             gameOverDetect();
-            print("isRunning");
+            // print("isRunning");
 
         }
         if (!(GameState.instance.sceneState == sceneState.onGameScene)) WipeTrash();

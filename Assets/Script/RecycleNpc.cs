@@ -25,7 +25,7 @@ public class RecycleNpc : MonoBehaviour
     {
         if (recycleNpcState == RecycleNpcState.Active)
         {
-            DialogueRun()
+            // DialogueRun();
         }
         if (recycleNpcState == RecycleNpcState.Inactive)
         {

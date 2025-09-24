@@ -405,7 +405,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.910295
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalRotation.w
@@ -437,7 +437,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_Name
-      value: SpawnPointWorkerR
+      value: SpawnPointWorkerR1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
+      propertyPath: m_TagString
+      value: WorkerSpawnPoint
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -694,7 +698,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.910295
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalRotation.w
@@ -726,7 +730,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_Name
-      value: SpawnPointWorkerR
+      value: SpawnPointWorkerR2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
+      propertyPath: m_TagString
+      value: WorkerSpawnPoint
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1104,6 +1112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb2ff1d1ac490a4ba2af2695f748f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buyed: 0
 --- !u!212 &315488711
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1636,7 +1645,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.910295
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1668,7 +1677,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_Name
-      value: SpawnPointWorkerL
+      value: SpawnPointWorkerL1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
+      propertyPath: m_TagString
+      value: WorkerSpawnPoint
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2888,6 +2901,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb2ff1d1ac490a4ba2af2695f748f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buyed: 0
 --- !u!212 &1053083195
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4224,6 +4238,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb2ff1d1ac490a4ba2af2695f748f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buyed: 0
 --- !u!212 &1926492592
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4488,12 +4503,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   total: 0
-  activeWorker: []
-  reserveWorker:
-  - {fileID: 1992196438}
-  - {fileID: 1926492590}
-  - {fileID: 315488709}
-  - {fileID: 1053083193}
 --- !u!4 &1929485651
 Transform:
   m_ObjectHideFlags: 0
@@ -4527,6 +4536,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1967405671}
   - component: {fileID: 1967405670}
+  - component: {fileID: 1967405672}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -4562,6 +4572,36 @@ Transform:
   m_Children: []
   m_Father: {fileID: 686142396}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1967405672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967405669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_NotificationBehavior: 0
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents: []
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: Player
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
 --- !u!1 &1992196438
 GameObject:
   m_ObjectHideFlags: 0
@@ -4664,6 +4704,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bb2ff1d1ac490a4ba2af2695f748f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  buyed: 0
 --- !u!1 &2120693731
 GameObject:
   m_ObjectHideFlags: 0
@@ -4855,7 +4896,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2745322104469198388, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_SortingOrder
-      value: 0
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4867,7 +4908,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -9.910295
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5646931114907826729, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4899,7 +4940,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
       propertyPath: m_Name
-      value: SpawnPointWorkerL
+      value: SpawnPointWorkerL2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6596444950995375745, guid: 34b3d9428c0a87b4ba3036fee2bcec89, type: 3}
+      propertyPath: m_TagString
+      value: WorkerSpawnPoint
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

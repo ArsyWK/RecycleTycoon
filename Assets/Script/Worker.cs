@@ -3,6 +3,7 @@ using UnityEngine;
 public class Worker : MonoBehaviour
 {
     private float income = 2f;
+    public bool buyed = false;
     public void boostIncome()
     {
         income *= income;
@@ -15,5 +16,8 @@ public class Worker : MonoBehaviour
     {
         return income;
     }
-    
+    void Update()
+    {
+        this.gameObject.SetActive(buyed);
+    }
 }
