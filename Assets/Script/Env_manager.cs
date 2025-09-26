@@ -23,14 +23,14 @@ public class Env_manager : MonoBehaviour
     private bool spawnScheduled = false;
     private float spawnCooldown = 5f;
     private float spawnInterval = 2f;
-    private Dictionary<sceneState, Vector3> scenePosition = new Dictionary<sceneState, Vector3>()
+    [SerializeField]private Dictionary<sceneState, Vector3> scenePosition = new Dictionary<sceneState, Vector3>()
     {
         {sceneState.onGameScene, new Vector3(0f, 0, -10)},
         {sceneState.onTrashBuyer, new Vector3(5.6f,0,-10)},
         {sceneState.onRecycleScene, new Vector3(11.3f,0,-10)}
     };
     
-    private List<sceneState> sceneOrder = new List<sceneState>()
+    [SerializeField]private List<sceneState> sceneOrder = new List<sceneState>()
     {
         sceneState.onGameScene,  
         sceneState.onTrashBuyer,
@@ -40,6 +40,7 @@ public class Env_manager : MonoBehaviour
     {
         if (sceneIndex > 2) sceneIndex = 2;
         if (sceneIndex < 0) sceneIndex = 0;
+        OnSceneLoaded();
         // print(GameState.instance.state);
         // print(GameState.instance.sceneState);
 
@@ -97,7 +98,13 @@ public class Env_manager : MonoBehaviour
 
     void OnSceneLoaded()
     {
-        SceneManager.sceneLoaded
+       
+        foreach (var worker in Worker_manager.instance.activeWorker)
+        {
+            worker.SetActive(sceneIndex!=0);    
+        }
+        
+    
     }
     public IEnumerator CallRandomTrash()
     {

@@ -21,6 +21,7 @@ public class Trash : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        Debug.Log(collision.gameObject.name);
         if (isInBin || GameState.instance.state != gameState.Playing) return;
 
         string myTag = this.tag;

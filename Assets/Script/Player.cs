@@ -42,7 +42,7 @@ public class Player : MonoBehaviour
             return;
         RaycastHit2D rayhit = Physics2D.GetRayIntersection(Camera.main.ScreenPointToRay(Mouse.current.position.ReadValue()));
         // if (!rayhit.collider) return;
-        Debug.Log("[Debug]OnclickFree" + "" + rayhit.collider.gameObject.name);
+        // Debug.Log("[Debug]OnclickFree" + "" + rayhit.collider.gameObject.name);
         if (rayhit.collider.gameObject.CompareTag("WorkerSpawnPoint"))
         {
             var Worker = rayhit.collider.gameObject.GetComponent<SpawnPointWorker>();
