@@ -130,10 +130,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 146
-        width: 49
-        height: 47
+        x: 16
+        y: 144
+        width: 48
+        height: 48
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,10 +152,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_1
       rect:
         serializedVersion: 2
-        x: 208
-        y: 163
-        width: 32
-        height: 29
+        x: 209
+        y: 164
+        width: 30
+        height: 27
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,10 +174,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_2
       rect:
         serializedVersion: 2
-        x: 211
-        y: 164
-        width: 10
-        height: 7
+        x: 212
+        y: 165
+        width: 8
+        height: 5
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,10 +196,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_3
       rect:
         serializedVersion: 2
-        x: 208
-        y: 146
-        width: 15
-        height: 13
+        x: 209
+        y: 147
+        width: 13
+        height: 11
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,10 +218,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_4
       rect:
         serializedVersion: 2
-        x: 224
-        y: 144
-        width: 16
-        height: 16
+        x: 225
+        y: 145
+        width: 14
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -240,10 +240,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_5
       rect:
         serializedVersion: 2
-        x: 15
-        y: 50
-        width: 48
-        height: 50
+        x: 16
+        y: 51
+        width: 47
+        height: 47
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -262,10 +262,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_6
       rect:
         serializedVersion: 2
-        x: 208
-        y: 95
-        width: 32
-        height: 49
+        x: 209
+        y: 113
+        width: 30
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -284,10 +284,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_7
       rect:
         serializedVersion: 2
-        x: 213
-        y: 84
-        width: 6
-        height: 8
+        x: 214
+        y: 85
+        width: 4
+        height: 6
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -306,10 +306,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_8
       rect:
         serializedVersion: 2
-        x: 227
-        y: 82
-        width: 9
-        height: 12
+        x: 228
+        y: 83
+        width: 7
+        height: 10
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -328,10 +328,10 @@ TextureImporter:
       name: Spritesheet_NatureFantasyAssetPackFree_9
       rect:
         serializedVersion: 2
-        x: 79
-        y: 15
-        width: 82
-        height: 18
+        x: 80
+        y: 16
+        width: 80
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
