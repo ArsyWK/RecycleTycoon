@@ -10,39 +10,31 @@ public class Worker_manager : MonoBehaviour
     public static Worker_manager instance;
     public float total = 0f;
     
-    private List<GameObject> activeWorker;
-    private List<GameObject> reserveWorker;
+    public List<GameObject> activeWorker;
     private int totalWorkerMoney;
     private void Awake()
     {
         if (instance == null) instance = this; else Destroy(instance);
-        foreach (var worker in reserveWorker)
-        {
-            worker.gameObject.SetActive(false);
-        }
+    
     }
-
-
-    public List<GameObject> getReserveWorker()
+    private void Update()
     {
-        return reserveWorker;
+      
+        
+        
     }
+
+
      public List<GameObject> getActiveWorker()
     {
         return activeWorker;
     }
-    public int getReserveWorkerCount()
-    {
-        return reserveWorker.Count;
-    }
+
      public int getActiveWorkerCount()
     {
         return activeWorker.Count; 
     }
-    public void AddReserveWorker(GameObject obj)
-    {
-        reserveWorker.Add(obj);
-    }
+  
     public void AddActiveWorker(GameObject obj)
     {
         activeWorker.Add(obj);

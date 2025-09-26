@@ -46,8 +46,9 @@ public class Player : MonoBehaviour
         if (rayhit.collider.gameObject.CompareTag("WorkerSpawnPoint"))
         {
             var Worker = rayhit.collider.gameObject.GetComponent<SpawnPointWorker>();
-            Worker.PlaceWorker(totalDuit);
             Worker.SpawnPointClicked = true;
+            Worker.PlaceWorker(totalDuit);
+            
         }
     }
 }

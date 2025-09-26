@@ -5,10 +5,11 @@ using System.Collections;
 using Unity.Mathematics;
 using NUnit.Framework.Constraints;
 using Unity.VisualScripting;
+using UnityEngine.SceneManagement;
 
 public class Env_manager : MonoBehaviour
 {
-    private int sceneIndex=0;
+    public int sceneIndex=0;
     public Camera cam;
     public bool inBoost;
     public static Env_manager instance;
@@ -94,7 +95,10 @@ public class Env_manager : MonoBehaviour
 
     }
 
-
+    void OnSceneLoaded()
+    {
+        SceneManager.sceneLoaded
+    }
     public IEnumerator CallRandomTrash()
     {
         if (GameState.instance.sceneState == sceneState.onGameScene &&

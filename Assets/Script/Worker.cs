@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 
 public class Worker : MonoBehaviour
@@ -16,8 +17,13 @@ public class Worker : MonoBehaviour
     {
         return income;
     }
+    public void Working()
+    {
+       Player.instance.totalDuit+=income;
+    }
     void Update()
     {
-        this.gameObject.SetActive(buyed);
+        Working();
+        
     }
 }
