@@ -1,0 +1,25 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+         "src": "../Assets/Script",
+          "files": [ "**/*.cs" ]
+        }
+      ],
+      "dest": "api",
+      "filter": "filterConfig.yml"
+    }
+  ],
+  "build": {
+    "content": [
+      { "files": [ "**/*.yml" ], "src": "api" },
+      { "files": [ "**/*.md" ], "src": "articles" }
+    ],
+    "dest": "_site",
+    "globalMetadata": {
+      "_appTitle": "Unity ToolsCreate Documentation"
+    },
+    "template": [ "default" ]
+  }
+}

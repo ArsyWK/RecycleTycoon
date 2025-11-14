@@ -21,7 +21,6 @@ public class Worker_manager : MonoBehaviour
     {
       
         
-        
     }
 
 

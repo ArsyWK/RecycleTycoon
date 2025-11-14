@@ -36,6 +36,7 @@ public class SpawnPointWorker : Worker_manager
         else
         {
             //log "money doesnt enough"
+            Debug.Log("Money not enough");
             return;
         }
         
