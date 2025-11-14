@@ -1609,7 +1609,67 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SpritesheetInfo_PlayerWithoutWeapon01a_0: 1125438204934412243
+      SpritesheetInfo_PlayerWithoutWeapon01a_1: -3523346245153764042
+      SpritesheetInfo_PlayerWithoutWeapon01a_10: -6403461342235955858
+      SpritesheetInfo_PlayerWithoutWeapon01a_11: 195551125523824993
+      SpritesheetInfo_PlayerWithoutWeapon01a_12: -4781912319869966121
+      SpritesheetInfo_PlayerWithoutWeapon01a_13: -2773338131549811213
+      SpritesheetInfo_PlayerWithoutWeapon01a_14: 2776658363606575714
+      SpritesheetInfo_PlayerWithoutWeapon01a_15: -5552347983137611330
+      SpritesheetInfo_PlayerWithoutWeapon01a_16: -5231596745038408929
+      SpritesheetInfo_PlayerWithoutWeapon01a_17: -36425641534294010
+      SpritesheetInfo_PlayerWithoutWeapon01a_18: -543096452279296087
+      SpritesheetInfo_PlayerWithoutWeapon01a_19: -171561304835731733
+      SpritesheetInfo_PlayerWithoutWeapon01a_2: 6780858558439422165
+      SpritesheetInfo_PlayerWithoutWeapon01a_20: 3046557412188566783
+      SpritesheetInfo_PlayerWithoutWeapon01a_21: -6376112951711948729
+      SpritesheetInfo_PlayerWithoutWeapon01a_22: -2463499187577089689
+      SpritesheetInfo_PlayerWithoutWeapon01a_23: -5533484106093551296
+      SpritesheetInfo_PlayerWithoutWeapon01a_24: -423383423239321304
+      SpritesheetInfo_PlayerWithoutWeapon01a_25: 2039238231056137748
+      SpritesheetInfo_PlayerWithoutWeapon01a_26: -136974800522505110
+      SpritesheetInfo_PlayerWithoutWeapon01a_27: -1616513041607148452
+      SpritesheetInfo_PlayerWithoutWeapon01a_28: 2760512926289553441
+      SpritesheetInfo_PlayerWithoutWeapon01a_29: -4373581411964461199
+      SpritesheetInfo_PlayerWithoutWeapon01a_3: 5943910405970743082
+      SpritesheetInfo_PlayerWithoutWeapon01a_30: -8237612742869861886
+      SpritesheetInfo_PlayerWithoutWeapon01a_31: 2437557290187720371
+      SpritesheetInfo_PlayerWithoutWeapon01a_32: 7001741066805827050
+      SpritesheetInfo_PlayerWithoutWeapon01a_33: 4417994955547713806
+      SpritesheetInfo_PlayerWithoutWeapon01a_34: 4095089048703475559
+      SpritesheetInfo_PlayerWithoutWeapon01a_35: -5152478046687985618
+      SpritesheetInfo_PlayerWithoutWeapon01a_36: -9022717972606420922
+      SpritesheetInfo_PlayerWithoutWeapon01a_37: 4347880029737761851
+      SpritesheetInfo_PlayerWithoutWeapon01a_38: -7152629371464913041
+      SpritesheetInfo_PlayerWithoutWeapon01a_39: 269202883532356316
+      SpritesheetInfo_PlayerWithoutWeapon01a_4: 1343363446634312830
+      SpritesheetInfo_PlayerWithoutWeapon01a_40: -2987429142844480888
+      SpritesheetInfo_PlayerWithoutWeapon01a_41: -1206279300793011258
+      SpritesheetInfo_PlayerWithoutWeapon01a_42: 8475446823885137287
+      SpritesheetInfo_PlayerWithoutWeapon01a_43: -5908429772729992955
+      SpritesheetInfo_PlayerWithoutWeapon01a_44: 1444690648629560912
+      SpritesheetInfo_PlayerWithoutWeapon01a_45: 8771224591512049862
+      SpritesheetInfo_PlayerWithoutWeapon01a_46: -5350109088128496323
+      SpritesheetInfo_PlayerWithoutWeapon01a_47: 676063961693835235
+      SpritesheetInfo_PlayerWithoutWeapon01a_48: -7201422312273503490
+      SpritesheetInfo_PlayerWithoutWeapon01a_49: -6864939423780647469
+      SpritesheetInfo_PlayerWithoutWeapon01a_5: -7728426063583216947
+      SpritesheetInfo_PlayerWithoutWeapon01a_50: 4418877963091452465
+      SpritesheetInfo_PlayerWithoutWeapon01a_51: 4790883282155862121
+      SpritesheetInfo_PlayerWithoutWeapon01a_52: -3424599543783842096
+      SpritesheetInfo_PlayerWithoutWeapon01a_53: -4203576331632150858
+      SpritesheetInfo_PlayerWithoutWeapon01a_54: 6791519170055075740
+      SpritesheetInfo_PlayerWithoutWeapon01a_55: 6325382320857397400
+      SpritesheetInfo_PlayerWithoutWeapon01a_56: -4411528853374093519
+      SpritesheetInfo_PlayerWithoutWeapon01a_57: -7760769399344735262
+      SpritesheetInfo_PlayerWithoutWeapon01a_58: -1842604142641093143
+      SpritesheetInfo_PlayerWithoutWeapon01a_59: -6381590839784326223
+      SpritesheetInfo_PlayerWithoutWeapon01a_6: -2723310887969941995
+      SpritesheetInfo_PlayerWithoutWeapon01a_7: -203844314363345436
+      SpritesheetInfo_PlayerWithoutWeapon01a_8: -5678860593756656851
+      SpritesheetInfo_PlayerWithoutWeapon01a_9: 5646505413648065523
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

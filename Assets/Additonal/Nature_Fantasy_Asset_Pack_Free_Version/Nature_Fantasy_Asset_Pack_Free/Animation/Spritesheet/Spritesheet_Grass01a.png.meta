@@ -584,7 +584,26 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Spritesheet_Grass01a_0: -765876321690281578
+      Spritesheet_Grass01a_1: 5783397772250229842
+      Spritesheet_Grass01a_10: 3821210242683960262
+      Spritesheet_Grass01a_11: 4103533878339518691
+      Spritesheet_Grass01a_12: 2595778274212354307
+      Spritesheet_Grass01a_13: -8956692200281783380
+      Spritesheet_Grass01a_14: 3748786390174286880
+      Spritesheet_Grass01a_15: -1185407712610396895
+      Spritesheet_Grass01a_16: 8274993070242337365
+      Spritesheet_Grass01a_17: -3250839168771181891
+      Spritesheet_Grass01a_18: -4859828544167834775
+      Spritesheet_Grass01a_2: -3576834990448235951
+      Spritesheet_Grass01a_3: -4837139688975059835
+      Spritesheet_Grass01a_4: 8088979430383355428
+      Spritesheet_Grass01a_5: -2024136030325040081
+      Spritesheet_Grass01a_6: -3766031244393140689
+      Spritesheet_Grass01a_7: -9155203298058008719
+      Spritesheet_Grass01a_8: 6226785762542757625
+      Spritesheet_Grass01a_9: -2928096793560443183
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

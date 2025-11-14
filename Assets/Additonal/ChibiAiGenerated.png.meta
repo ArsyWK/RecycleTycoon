@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ChibiAiGenerated_0: 5873163009054546448
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

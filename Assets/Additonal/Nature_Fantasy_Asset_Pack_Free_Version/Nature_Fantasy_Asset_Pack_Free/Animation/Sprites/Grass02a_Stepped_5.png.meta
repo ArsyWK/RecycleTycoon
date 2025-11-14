@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Grass02a_Stepped_5_0: 1922036329379991019
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PlayerAttackSlash01a_6_0: -5769988837675728363
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

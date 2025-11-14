@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Grass02a_Shaken_2_0: -904710917626973634
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

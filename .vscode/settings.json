@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "toolsCreate.sln"
+    "dotnet.defaultSolution": "RecycleTycoon.sln"
 }
