@@ -784,7 +784,34 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Spritesheet_PlayerWithWeapon01a_0: 6523856800657495773
+      Spritesheet_PlayerWithWeapon01a_1: -5808569584249822411
+      Spritesheet_PlayerWithWeapon01a_10: -5282770634959946644
+      Spritesheet_PlayerWithWeapon01a_11: -7239249262427145550
+      Spritesheet_PlayerWithWeapon01a_12: -85026485906354815
+      Spritesheet_PlayerWithWeapon01a_13: -3094448364301571455
+      Spritesheet_PlayerWithWeapon01a_14: 6200395582737036999
+      Spritesheet_PlayerWithWeapon01a_15: -4451153882762863164
+      Spritesheet_PlayerWithWeapon01a_16: -1370026615692390071
+      Spritesheet_PlayerWithWeapon01a_17: 5867390706817285023
+      Spritesheet_PlayerWithWeapon01a_18: -3639541858264122355
+      Spritesheet_PlayerWithWeapon01a_19: -8764479790098442352
+      Spritesheet_PlayerWithWeapon01a_2: -6322450278515833155
+      Spritesheet_PlayerWithWeapon01a_20: -8467412940433783385
+      Spritesheet_PlayerWithWeapon01a_21: -7830039173172271646
+      Spritesheet_PlayerWithWeapon01a_22: 3729976336222686008
+      Spritesheet_PlayerWithWeapon01a_23: 751910682763125387
+      Spritesheet_PlayerWithWeapon01a_24: -356615161447738913
+      Spritesheet_PlayerWithWeapon01a_25: 1120857533525418469
+      Spritesheet_PlayerWithWeapon01a_26: 5203275692830065318
+      Spritesheet_PlayerWithWeapon01a_3: 8971671277689370702
+      Spritesheet_PlayerWithWeapon01a_4: -5839161552448640848
+      Spritesheet_PlayerWithWeapon01a_5: 8621024763172277376
+      Spritesheet_PlayerWithWeapon01a_6: -2207115312044010348
+      Spritesheet_PlayerWithWeapon01a_7: -1441744220397863443
+      Spritesheet_PlayerWithWeapon01a_8: 7872087242551406740
+      Spritesheet_PlayerWithWeapon01a_9: 1304706431802624427
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

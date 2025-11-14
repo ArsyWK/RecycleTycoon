@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Crate01a_Idle_1_0: -1241432234051698610
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

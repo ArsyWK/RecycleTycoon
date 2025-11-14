@@ -1509,7 +1509,63 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SpritesheetInfo_Grass01a_0: -4659381592273901829
+      SpritesheetInfo_Grass01a_1: -335583773878789819
+      SpritesheetInfo_Grass01a_10: -7345279892611845144
+      SpritesheetInfo_Grass01a_11: 7206598883142095854
+      SpritesheetInfo_Grass01a_12: 2417267930475288008
+      SpritesheetInfo_Grass01a_13: -7943737178536486649
+      SpritesheetInfo_Grass01a_14: -7472791255684545112
+      SpritesheetInfo_Grass01a_15: 6995237119737848314
+      SpritesheetInfo_Grass01a_16: -5032741612375666500
+      SpritesheetInfo_Grass01a_17: 609594297627208503
+      SpritesheetInfo_Grass01a_18: 6242093547776825309
+      SpritesheetInfo_Grass01a_19: 2452016094443936840
+      SpritesheetInfo_Grass01a_2: 110676891103420848
+      SpritesheetInfo_Grass01a_20: 4156408490819457323
+      SpritesheetInfo_Grass01a_21: 4208317676592035424
+      SpritesheetInfo_Grass01a_22: -7758491957408333114
+      SpritesheetInfo_Grass01a_23: -1397898624268369215
+      SpritesheetInfo_Grass01a_24: 7159233644592687273
+      SpritesheetInfo_Grass01a_25: -8917890074818043273
+      SpritesheetInfo_Grass01a_26: 3959265484137949458
+      SpritesheetInfo_Grass01a_27: 5627897544466532781
+      SpritesheetInfo_Grass01a_28: 7080961082290680231
+      SpritesheetInfo_Grass01a_29: 2782288759802026671
+      SpritesheetInfo_Grass01a_3: -8180500611432476749
+      SpritesheetInfo_Grass01a_30: 519798729919732603
+      SpritesheetInfo_Grass01a_31: -6011113567628664052
+      SpritesheetInfo_Grass01a_32: -7183757267344349352
+      SpritesheetInfo_Grass01a_33: -6810125360904193154
+      SpritesheetInfo_Grass01a_34: 1047799710243014374
+      SpritesheetInfo_Grass01a_35: -3721122789058617727
+      SpritesheetInfo_Grass01a_36: -8810968671609390404
+      SpritesheetInfo_Grass01a_37: -6868656557285511939
+      SpritesheetInfo_Grass01a_38: -6165934932415894606
+      SpritesheetInfo_Grass01a_39: 732278214078782398
+      SpritesheetInfo_Grass01a_4: 6075602155765718360
+      SpritesheetInfo_Grass01a_40: 5242953162176903385
+      SpritesheetInfo_Grass01a_41: 3959317558361921882
+      SpritesheetInfo_Grass01a_42: 5367820523433803288
+      SpritesheetInfo_Grass01a_43: 5861208292103107176
+      SpritesheetInfo_Grass01a_44: 8504642844722130551
+      SpritesheetInfo_Grass01a_45: -2369205879617257020
+      SpritesheetInfo_Grass01a_46: -7207212049976396963
+      SpritesheetInfo_Grass01a_47: 3044669661344527298
+      SpritesheetInfo_Grass01a_48: -1885204015940797934
+      SpritesheetInfo_Grass01a_49: -8507774982223340224
+      SpritesheetInfo_Grass01a_5: 2686419669512150750
+      SpritesheetInfo_Grass01a_50: 8567553552631731616
+      SpritesheetInfo_Grass01a_51: 4260487612390081925
+      SpritesheetInfo_Grass01a_52: 1457356286277612305
+      SpritesheetInfo_Grass01a_53: 4452217404407579960
+      SpritesheetInfo_Grass01a_54: 5590854493319042651
+      SpritesheetInfo_Grass01a_55: -6530267612980913965
+      SpritesheetInfo_Grass01a_6: -4145354870294796745
+      SpritesheetInfo_Grass01a_7: 3472696278075009659
+      SpritesheetInfo_Grass01a_8: -3595339326631851567
+      SpritesheetInfo_Grass01a_9: -6729943096995574918
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

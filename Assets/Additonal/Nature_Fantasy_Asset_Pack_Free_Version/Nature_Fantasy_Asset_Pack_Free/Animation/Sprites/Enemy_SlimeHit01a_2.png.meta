@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Enemy_SlimeHit01a_2_0: 3160407917831221660
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

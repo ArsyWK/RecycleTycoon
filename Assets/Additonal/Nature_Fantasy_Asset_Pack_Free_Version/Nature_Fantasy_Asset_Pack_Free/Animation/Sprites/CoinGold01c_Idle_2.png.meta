@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      CoinGold01c_Idle_2_0: 1195912361001662097
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

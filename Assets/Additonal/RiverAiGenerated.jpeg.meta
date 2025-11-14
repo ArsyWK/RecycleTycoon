@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      RiverAiGenerated_0: -2227842779053681435
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

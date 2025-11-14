@@ -1609,7 +1609,67 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SpritesheetInfo_PlayerBase01a_0: 1473720417372664367
+      SpritesheetInfo_PlayerBase01a_1: 2797934240956729630
+      SpritesheetInfo_PlayerBase01a_10: 3154848165159917680
+      SpritesheetInfo_PlayerBase01a_11: 7367747364513813355
+      SpritesheetInfo_PlayerBase01a_12: -2574027829285471223
+      SpritesheetInfo_PlayerBase01a_13: -5463786405824275653
+      SpritesheetInfo_PlayerBase01a_14: -1835150753124086877
+      SpritesheetInfo_PlayerBase01a_15: 721794885626547462
+      SpritesheetInfo_PlayerBase01a_16: -4231673972333295075
+      SpritesheetInfo_PlayerBase01a_17: 2719495888293373321
+      SpritesheetInfo_PlayerBase01a_18: -8747026831969401197
+      SpritesheetInfo_PlayerBase01a_19: 7261987118516725020
+      SpritesheetInfo_PlayerBase01a_2: 6916519261177272605
+      SpritesheetInfo_PlayerBase01a_20: 9023077121369863392
+      SpritesheetInfo_PlayerBase01a_21: -6620448300416269137
+      SpritesheetInfo_PlayerBase01a_22: -5395976260911631555
+      SpritesheetInfo_PlayerBase01a_23: -3058704634922585563
+      SpritesheetInfo_PlayerBase01a_24: -3606823200937176729
+      SpritesheetInfo_PlayerBase01a_25: 700837269251616132
+      SpritesheetInfo_PlayerBase01a_26: -5129251615695033247
+      SpritesheetInfo_PlayerBase01a_27: -9152294980571514101
+      SpritesheetInfo_PlayerBase01a_28: -619748162978354771
+      SpritesheetInfo_PlayerBase01a_29: -5573521374345177561
+      SpritesheetInfo_PlayerBase01a_3: -6407972194705718157
+      SpritesheetInfo_PlayerBase01a_30: -1439902146488591193
+      SpritesheetInfo_PlayerBase01a_31: 1012691655079580785
+      SpritesheetInfo_PlayerBase01a_32: 106685909479093098
+      SpritesheetInfo_PlayerBase01a_33: -1765535515423266346
+      SpritesheetInfo_PlayerBase01a_34: -2642073451956223365
+      SpritesheetInfo_PlayerBase01a_35: 1552230969888263629
+      SpritesheetInfo_PlayerBase01a_36: 2240401797985172994
+      SpritesheetInfo_PlayerBase01a_37: -2365706203677759437
+      SpritesheetInfo_PlayerBase01a_38: -8173990018157837938
+      SpritesheetInfo_PlayerBase01a_39: 7809600197470045868
+      SpritesheetInfo_PlayerBase01a_4: 2990503643552767351
+      SpritesheetInfo_PlayerBase01a_40: 8623954269008105031
+      SpritesheetInfo_PlayerBase01a_41: -8207071211428482747
+      SpritesheetInfo_PlayerBase01a_42: -1594651235216701224
+      SpritesheetInfo_PlayerBase01a_43: -5688944185434867696
+      SpritesheetInfo_PlayerBase01a_44: 4776069665462117161
+      SpritesheetInfo_PlayerBase01a_45: -4427381701673634733
+      SpritesheetInfo_PlayerBase01a_46: 4593301264479489707
+      SpritesheetInfo_PlayerBase01a_47: -2192967528595803707
+      SpritesheetInfo_PlayerBase01a_48: -1926442842772001273
+      SpritesheetInfo_PlayerBase01a_49: 5182293462145904137
+      SpritesheetInfo_PlayerBase01a_5: 5402271336949605444
+      SpritesheetInfo_PlayerBase01a_50: -726638278596889402
+      SpritesheetInfo_PlayerBase01a_51: -3483217431041897150
+      SpritesheetInfo_PlayerBase01a_52: 4715726048094977028
+      SpritesheetInfo_PlayerBase01a_53: 2150136927509662931
+      SpritesheetInfo_PlayerBase01a_54: 6879370918747257504
+      SpritesheetInfo_PlayerBase01a_55: -3158368861241914215
+      SpritesheetInfo_PlayerBase01a_56: -6009487650461428429
+      SpritesheetInfo_PlayerBase01a_57: -2659077978610373738
+      SpritesheetInfo_PlayerBase01a_58: 830649801732164042
+      SpritesheetInfo_PlayerBase01a_59: 5240491259248111725
+      SpritesheetInfo_PlayerBase01a_6: -8866792366202562527
+      SpritesheetInfo_PlayerBase01a_7: -7495553333032529676
+      SpritesheetInfo_PlayerBase01a_8: 496903525266518183
+      SpritesheetInfo_PlayerBase01a_9: -6305436244342322028
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

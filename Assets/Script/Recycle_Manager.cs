@@ -1,7 +1,9 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using Unity.Mathematics;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Recycle_Manager : MonoBehaviour
 {
@@ -19,6 +21,8 @@ public class Recycle_Manager : MonoBehaviour
     
     public List<GameObject> RecycleItemOutput =new();
     public GameObject RecycleCraftPopup;
+    //hardcoded button
+    public List<GameObject> Recyclebutton;
 
     // Gameobject Reference
     // public GameObject Chair;
@@ -27,13 +31,14 @@ public class Recycle_Manager : MonoBehaviour
     // public GameObject Sandals;
     // public GameObject Backpack;
     // public GameObject StatuePrinted;
-    List<GameObject> RecycleItem;
+    public List<GameObject> RecycleItem;
 
     public static Recycle_Manager instance;
 
     private void Awake()
     {
         RecycleItemOutput = null;
+        HideButton(Recyclebutton);
         if (instance == null) instance = this; else Destroy(instance);
     }
 
@@ -50,13 +55,34 @@ public class Recycle_Manager : MonoBehaviour
         }
         return true;
     }
-
-    public void Recycling(Dictionary<String,int[]> Dict, String itemName)
+    void HideButton(List<GameObject>button)
     {
-        if (Dict == null||!Dict.ContainsKey(itemName)) return;
-        bool ReadyCraft= isReadyToCraft(itemName);
-    
-        if (ReadyCraft)
+        foreach (GameObject item in button)
+        {
+            item.SetActive(false);
+        }
+    }
+    void initButton(String name)
+    {
+        foreach (GameObject button in Recyclebutton)
+        {
+            for (int i = 0; i < Recyclebutton.Count; i++)
+            {
+                var BChild = button.transform.GetChild(i).GetComponent<Text>();
+                BChild.text = name;
+            }
+        }
+    }
+
+    IEnumerator RecycleAsync(Dictionary<String, int[]> Dict, String itemName)
+    {
+        var sceneIndex = Env_manager.instance.sceneIndex;
+        bool SI = sceneIndex != 1 && sceneIndex != 3;
+        if (!SI) yield return null; 
+        if (Dict == null || !Dict.ContainsKey(itemName)) yield return null;
+        bool ReadyCraft = isReadyToCraft(itemName);
+        initButton(name);
+        do
         {
             foreach (GameObject item in RecycleItem)
             {
@@ -67,5 +93,7 @@ public class Recycle_Manager : MonoBehaviour
                 }
             }
         }
+        while (ReadyCraft);
+        yield return new WaitForSeconds(5);
     }
 }

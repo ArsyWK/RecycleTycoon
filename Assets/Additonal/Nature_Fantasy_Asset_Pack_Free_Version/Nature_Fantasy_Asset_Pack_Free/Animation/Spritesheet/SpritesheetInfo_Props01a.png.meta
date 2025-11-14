@@ -859,7 +859,37 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SpritesheetInfo_Props01a_0: -4025936523002341062
+      SpritesheetInfo_Props01a_1: 110681700376307655
+      SpritesheetInfo_Props01a_10: -6026504406022545061
+      SpritesheetInfo_Props01a_11: 421089288159700275
+      SpritesheetInfo_Props01a_12: 358132315186846286
+      SpritesheetInfo_Props01a_13: 4417948099688171411
+      SpritesheetInfo_Props01a_14: 5359944410275256097
+      SpritesheetInfo_Props01a_15: 3014931000046958063
+      SpritesheetInfo_Props01a_16: 5325558893245232743
+      SpritesheetInfo_Props01a_17: -7766316117735479055
+      SpritesheetInfo_Props01a_18: 1693995176293780037
+      SpritesheetInfo_Props01a_19: 5712071357352244135
+      SpritesheetInfo_Props01a_2: -3848025198499335314
+      SpritesheetInfo_Props01a_20: 6527851418379737244
+      SpritesheetInfo_Props01a_21: 1026241244875831353
+      SpritesheetInfo_Props01a_22: -5586982847348762064
+      SpritesheetInfo_Props01a_23: 8559119278775165874
+      SpritesheetInfo_Props01a_24: 3690593363696168520
+      SpritesheetInfo_Props01a_25: -4832664672391522948
+      SpritesheetInfo_Props01a_26: 5383081283279930309
+      SpritesheetInfo_Props01a_27: 8669039780452655514
+      SpritesheetInfo_Props01a_28: 7241327259045533912
+      SpritesheetInfo_Props01a_29: -8311633029828208410
+      SpritesheetInfo_Props01a_3: -2311019342643400585
+      SpritesheetInfo_Props01a_4: 5711993284927824028
+      SpritesheetInfo_Props01a_5: -5018252253949302184
+      SpritesheetInfo_Props01a_6: 6008011887784422688
+      SpritesheetInfo_Props01a_7: 5408013965316642406
+      SpritesheetInfo_Props01a_8: -1259786797412665892
+      SpritesheetInfo_Props01a_9: 8240665978100329278
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

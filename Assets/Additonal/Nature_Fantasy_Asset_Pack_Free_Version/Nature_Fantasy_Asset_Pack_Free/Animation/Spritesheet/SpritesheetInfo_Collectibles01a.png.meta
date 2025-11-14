@@ -584,7 +584,26 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SpritesheetInfo_Collectibles01a_0: -9073214049456477480
+      SpritesheetInfo_Collectibles01a_1: -5247325566550799308
+      SpritesheetInfo_Collectibles01a_10: -6694399494860516880
+      SpritesheetInfo_Collectibles01a_11: -5249738901272688348
+      SpritesheetInfo_Collectibles01a_12: 6718622527964318906
+      SpritesheetInfo_Collectibles01a_13: 5120794859323461485
+      SpritesheetInfo_Collectibles01a_14: 1696515980418053338
+      SpritesheetInfo_Collectibles01a_15: 3254862862375436165
+      SpritesheetInfo_Collectibles01a_16: -2355408467124470344
+      SpritesheetInfo_Collectibles01a_17: -2963149691864036539
+      SpritesheetInfo_Collectibles01a_18: 5515240014081735448
+      SpritesheetInfo_Collectibles01a_2: -6578819509144826457
+      SpritesheetInfo_Collectibles01a_3: -4750965051157918879
+      SpritesheetInfo_Collectibles01a_4: 4185322916615334801
+      SpritesheetInfo_Collectibles01a_5: 5025272739675871639
+      SpritesheetInfo_Collectibles01a_6: 705680199873543776
+      SpritesheetInfo_Collectibles01a_7: 4924753322849442691
+      SpritesheetInfo_Collectibles01a_8: -3730187874952114159
+      SpritesheetInfo_Collectibles01a_9: 7268981438939698145
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
