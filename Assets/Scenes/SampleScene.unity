@@ -2377,7 +2377,7 @@ GameObject:
   - component: {fileID: 226085389}
   - component: {fileID: 226085388}
   - component: {fileID: 226085387}
-  - component: {fileID: 226085386}
+  - component: {fileID: 226085390}
   m_Layer: 5
   m_Name: Button (Legacy) (2)
   m_TagString: Untagged
@@ -2405,18 +2405,6 @@ RectTransform:
   m_AnchoredPosition: {x: -265.5, y: 0}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &226085386
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 226085384}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &226085387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2461,7 +2449,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 226085386}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
@@ -2511,6 +2499,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 226085384}
   m_CullTransparentMesh: 1
+--- !u!114 &226085390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226085384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d91157475f1f6a04590dc77083463f42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &239452507
 GameObject:
   m_ObjectHideFlags: 0
@@ -2697,7 +2697,6 @@ GameObject:
   - component: {fileID: 246529852}
   - component: {fileID: 246529851}
   - component: {fileID: 246529850}
-  - component: {fileID: 246529849}
   m_Layer: 5
   m_Name: Button (Legacy) (7)
   m_TagString: Untagged
@@ -2725,18 +2724,6 @@ RectTransform:
   m_AnchoredPosition: {x: 265.5, y: -471}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &246529849
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 246529847}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &246529850
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2781,7 +2768,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 246529849}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
@@ -5946,7 +5933,6 @@ GameObject:
   - component: {fileID: 652822428}
   - component: {fileID: 652822427}
   - component: {fileID: 652822426}
-  - component: {fileID: 652822425}
   m_Layer: 5
   m_Name: Button (Legacy) (5)
   m_TagString: Untagged
@@ -5974,18 +5960,6 @@ RectTransform:
   m_AnchoredPosition: {x: 265.5, y: -219}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &652822425
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652822423}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &652822426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6030,7 +6004,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 652822425}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
@@ -6511,7 +6485,6 @@ GameObject:
   - component: {fileID: 689315665}
   - component: {fileID: 689315664}
   - component: {fileID: 689315663}
-  - component: {fileID: 689315662}
   m_Layer: 5
   m_Name: Button (Legacy) (6)
   m_TagString: Untagged
@@ -6539,18 +6512,6 @@ RectTransform:
   m_AnchoredPosition: {x: -265.5, y: -471}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &689315662
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 689315660}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &689315663
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6595,7 +6556,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 689315662}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
@@ -8569,7 +8530,6 @@ GameObject:
   - component: {fileID: 945305240}
   - component: {fileID: 945305239}
   - component: {fileID: 945305238}
-  - component: {fileID: 945305237}
   m_Layer: 5
   m_Name: Button (Legacy) (3)
   m_TagString: Untagged
@@ -8597,18 +8557,6 @@ RectTransform:
   m_AnchoredPosition: {x: 265.5, y: 0}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &945305237
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945305235}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &945305238
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8653,7 +8601,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 945305237}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
@@ -15115,7 +15063,6 @@ GameObject:
   - component: {fileID: 1637272663}
   - component: {fileID: 1637272662}
   - component: {fileID: 1637272661}
-  - component: {fileID: 1637272660}
   m_Layer: 5
   m_Name: Button (Legacy) (4)
   m_TagString: Untagged
@@ -15143,18 +15090,6 @@ RectTransform:
   m_AnchoredPosition: {x: -265.5, y: -219}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1637272660
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1637272658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 799e0089e0a31f4469140477337e06a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1637272661
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15199,7 +15134,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1637272660}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Stop, Assembly-CSharp
         m_MethodName: moveCamera
         m_Mode: 1
