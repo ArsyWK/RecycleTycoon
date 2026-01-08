@@ -6,7 +6,17 @@ public class Trash : MonoBehaviour
     public bool isInBin = false;
     public float price = 5f;
     public bool isCurrentlyOverlapping;
-
+    
+private void Awake()
+   { 
+    price = this.gameobject.Name switch
+       {
+        "Metal"=> 10f,
+         "Glass"=> 8f,
+         "Plastic"=> 3f,
+         "Paper" => 1f
+        }
+    }
     private void Update()
     {
         if (isInBin || !Env_manager.instance.currentlyActiveTrash.Contains(this.gameObject)) return;
