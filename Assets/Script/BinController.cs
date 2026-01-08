@@ -24,12 +24,6 @@ public class BinController : MonoBehaviour
         var Total = metal.Count + paper.Count + plastic.Count + glass.Count;
         return Total>=20;
     }
-    public void trashprice()
-    {
-        //var currenttrashname = mousehit.gameobject.name or moushit.name
-        //var price;
-        //price = currenttrashname switch
-        //"Metal"=>10f
-    }
+    
 
 }
