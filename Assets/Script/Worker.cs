@@ -17,9 +17,15 @@ public class Worker : MonoBehaviour
     {
         return income;
     }
-    public void Working()
-    {
-       Player.instance.totalDuit+=income;
+    
+    IEnumerator work()
+   {
+      While(true)
+        {
+
+        yield return New wait for second(10f)
+        Working()
+         }
     }
     void Update()
     {
