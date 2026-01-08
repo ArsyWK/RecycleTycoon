@@ -22,14 +22,8 @@ public class Worker : MonoBehaviour
    {
       While(true)
         {
-
         yield return New wait for second(10f)
         Working()
-         }
-    }
-    void Update()
-    {
-        Working();
-        
+      }
     }
 }
