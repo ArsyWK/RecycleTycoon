@@ -1,3 +1,5 @@
+using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Trash : MonoBehaviour
@@ -8,14 +10,15 @@ public class Trash : MonoBehaviour
     public bool isCurrentlyOverlapping;
     
 private void Awake()
-   { 
-    price = this.gameobject.Name switch
-       {
-        "Metal"=> 10f,
-         "Glass"=> 8f,
-         "Plastic"=> 3f,
-         "Paper" => 1f
-        }
+    {
+        price = this.gameObject.name.Replace("(Clone)", "") switch
+        {
+            "Metal" => 10f,
+            "Glass" => 8f,
+            "Plastic" => 3f,
+            "Paper" => 1f,
+            _=> 0f
+        };
     }
     private void Update()
     {

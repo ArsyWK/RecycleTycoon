@@ -859,7 +859,37 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Spritesheet_Enemy_Slime01a_0: -3429061582709787641
+      Spritesheet_Enemy_Slime01a_1: -7623819319072875065
+      Spritesheet_Enemy_Slime01a_10: 551121305172413230
+      Spritesheet_Enemy_Slime01a_11: 6754156642824612331
+      Spritesheet_Enemy_Slime01a_12: -8003515781890235377
+      Spritesheet_Enemy_Slime01a_13: 7944253195029121977
+      Spritesheet_Enemy_Slime01a_14: 4044076256988165282
+      Spritesheet_Enemy_Slime01a_15: 3828920113584697445
+      Spritesheet_Enemy_Slime01a_16: 3614241837590300027
+      Spritesheet_Enemy_Slime01a_17: 7041437639883911995
+      Spritesheet_Enemy_Slime01a_18: 453881832250692824
+      Spritesheet_Enemy_Slime01a_19: 2535134342396360226
+      Spritesheet_Enemy_Slime01a_2: 8800680177468963751
+      Spritesheet_Enemy_Slime01a_20: 6815852406089590929
+      Spritesheet_Enemy_Slime01a_21: -4704577642097623169
+      Spritesheet_Enemy_Slime01a_22: 1852418669090824780
+      Spritesheet_Enemy_Slime01a_23: -6168847657733415756
+      Spritesheet_Enemy_Slime01a_24: -7059326404981850330
+      Spritesheet_Enemy_Slime01a_25: 3797635702788195790
+      Spritesheet_Enemy_Slime01a_26: -4574358765364840865
+      Spritesheet_Enemy_Slime01a_27: -4141242284836393018
+      Spritesheet_Enemy_Slime01a_28: 5221714615969850493
+      Spritesheet_Enemy_Slime01a_29: -2641632243489877926
+      Spritesheet_Enemy_Slime01a_3: -7859600361898333894
+      Spritesheet_Enemy_Slime01a_4: -963521213666534629
+      Spritesheet_Enemy_Slime01a_5: 5551923163512182665
+      Spritesheet_Enemy_Slime01a_6: -3268353397905784153
+      Spritesheet_Enemy_Slime01a_7: 1476720172541887823
+      Spritesheet_Enemy_Slime01a_8: -5014314917351880105
+      Spritesheet_Enemy_Slime01a_9: -7056437494406467064
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

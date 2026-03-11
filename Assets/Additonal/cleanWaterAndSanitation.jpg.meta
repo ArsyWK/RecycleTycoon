@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      cleanWaterAndSanitation_0: 5416741847031488883
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

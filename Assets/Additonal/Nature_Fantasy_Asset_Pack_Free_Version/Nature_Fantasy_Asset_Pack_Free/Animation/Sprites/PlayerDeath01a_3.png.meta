@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PlayerDeath01a_3_0: 4127081221537171061
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

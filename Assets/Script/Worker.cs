@@ -1,3 +1,4 @@
+using System.Collections;
 using JetBrains.Annotations;
 using UnityEngine;
 
@@ -17,13 +18,18 @@ public class Worker : MonoBehaviour
     {
         return income;
     }
-    
+
+    private void working()
+    {
+        
+    }
+
     IEnumerator work()
    {
-      While(true)
+      while(true)
         {
-        yield return New wait for second(10f)
-        Working()
+        yield return new WaitForSeconds (10f);
+        // working();
       }
     }
 }

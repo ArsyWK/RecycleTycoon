@@ -1,11 +1,11 @@
+using DG.Tweening;
 using UnityEngine;
 
 public class StartButton : MonoBehaviour
 {
-    public static StartButton instance;
     private void Awake()
     {
-        if (instance == null) instance = this; else Destroy(instance);
+    
         
     }
     public void startTrashGenerate()
@@ -20,6 +20,10 @@ public class StartButton : MonoBehaviour
     }
     public void moveCamera()
     {
-        Env_manager.instance.MoveScene(true);
+        int index = int.Parse(this.gameObject.name);
+        var newState = Env_manager.instance.sceneOrder[index];
+        var targetPosition = Env_manager.instance.scenePosition[newState];
+        Env_manager.instance.cam.transform.DOMove(targetPosition,1f);
+        GameState.instance.sceneState = newState;
     }
 }

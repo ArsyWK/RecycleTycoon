@@ -23,14 +23,14 @@ public class Env_manager : MonoBehaviour
     private bool spawnScheduled = false;
     private float spawnCooldown = 5f;
     private float spawnInterval = 2f;
-    [SerializeField]private Dictionary<sceneState, Vector3> scenePosition = new Dictionary<sceneState, Vector3>()
+    [SerializeField]public Dictionary<sceneState, Vector3> scenePosition = new Dictionary<sceneState, Vector3>()
     {
         {sceneState.onGameScene, new Vector3(0f, 0, -10)},
         {sceneState.onTrashBuyer, new Vector3(5.6f,0,-10)},
         {sceneState.onRecycleScene, new Vector3(11.3f,0,-10)}
     };
     
-    [SerializeField]private List<sceneState> sceneOrder = new List<sceneState>()
+    [SerializeField]public List<sceneState> sceneOrder = new List<sceneState>()
     {
         sceneState.onGameScene,  
         sceneState.onTrashBuyer,
